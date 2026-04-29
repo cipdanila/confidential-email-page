@@ -1,0 +1,50 @@
+#email {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #fffcf2;
+    margin: 50px auto;
+    padding: 50px;
+    width: 500px;
+    border: 2px solid black;
+    box-shadow: 5px 3px 3px gray;
+    box-sizing: border-box;
+}
+
+#confidential {
+    display: inline-block;
+    margin-left: 100px;
+    padding: 10px;
+    text-align: center;
+    font-size: 30px;
+    transform: rotate(-20deg);
+    color: red;
+    border: 5px solid red;
+    font-weight: bold;
+}
+
+#top-secret {
+    display: inline-block;
+    margin-left: 200px;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    transform: rotate(15deg);
+    color: red;
+    border: 5px solid red;
+    font-weight: bold;
+}
+
+#confidential, #top-secret {
+    opacity: 0.8;
+    border-radius: 5px;
+}
+
+/* 
+   Note on Accessibility: 
+   The .blurred class is used for visual effect. 
+   To maintain accessibility, the 'title' attribute is used in HTML 
+   to provide a text alternative for screen readers and tooltips.
+*/
+.blurred {
+    filter: blur(3px);
+    cursor: help; /* Change cursor to indicate existing tooltip */
+}
